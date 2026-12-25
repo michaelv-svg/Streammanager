@@ -2,16 +2,16 @@
   "schema_version": 1,
   "product": "Stream Manager AI",
   "channel": "stable",
-  "current_version": "2.8.0",
-  "latest_version": "2.8.1",
+  "current_version": "2.8.1",
+  "latest_version": "2.8.2",
   "published": true,
-  "release_name": "Stream Manager AI 2.8.1",
-  "release_url": "https://github.com/michaelv-svg/Streammanager/releases/tag/v2.8.1",
-  "download_url": "https://github.com/michaelv-svg/Streammanager/releases/download/v2.8.1/stream-manager-ai-v2.8.1-release.zip",
-  "sha256": "5a68ea87d6e44f61befa19d87fc798bacc5c672181eb227b0e9886155edbbddf",
+  "release_name": "Stream Manager AI V2.8.2 – Update Test",
+  "release_url": "https://github.com/michaelv-svg/Streammanager/releases/tag/v2.8.2",
+  "download_url": "https://github.com/michaelv-svg/Streammanager/releases/download/v2.8.2/stream-manager-ai-v2.8.2-update-test.zip",
+  "sha256": "7f94b243d46fb1d276766ca396879989b54fe94f19469ff9614a8dfca750b7c6",
   "minimum_updater_version": "1.0.0",
   "release_notes": [
-    "First published stable release for the HTTPS update feed.",
-    "Release archive SHA-256 is published by GitHub and matches the updater manifest."
+    "Controlled update test from V2.8.1 to V2.8.2.",
+    "ZIP asset is published on GitHub; SHA-256 matches GitHub's asset digest."
   ]
 }
