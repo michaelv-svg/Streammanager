@@ -2,16 +2,18 @@
   "schema_version": 1,
   "product": "Stream Manager AI",
   "channel": "stable",
-  "current_version": "2.8.1",
-  "latest_version": "2.8.2",
+  "current_version": "2.8.2",
+  "latest_version": "2.9.0",
   "published": true,
-  "release_name": "Stream Manager AI V2.8.2 – Update Test",
-  "release_url": "https://github.com/michaelv-svg/Streammanager/releases/tag/v2.8.2",
-  "download_url": "https://github.com/michaelv-svg/Streammanager/releases/download/v2.8.2/stream-manager-ai-v2.8.2-update-test.zip",
-  "sha256": "7f94b243d46fb1d276766ca396879989b54fe94f19469ff9614a8dfca750b7c6",
+  "release_name": "Stream Manager AI V2.9.0 – Replay Coach 2.0",
+  "release_url": "https://github.com/michaelv-svg/Streammanager/releases/tag/v2.9.0",
+  "download_url": "https://github.com/michaelv-svg/Streammanager/releases/download/v2.9.0/stream-manager-ai-v2.9.0-replay-coach-2.zip",
+  "sha256": "2be6bd1ec41e951883910d5e3658e23cffde2870ae911d69fdb17cb34ea92264",
   "minimum_updater_version": "1.0.0",
   "release_notes": [
-    "Controlled update test from V2.8.1 to V2.8.2.",
-    "ZIP asset is published on GitHub; SHA-256 matches GitHub's asset digest."
+    "Replay Coach 2.0 release.",
+    "Adds action-sequence analysis and cumulative combat interpretation.",
+    "Separates decision quality from outcome quality and avoids hindsight bias.",
+    "Reports uncertainty when replay evidence is insufficient."
   ]
 }
